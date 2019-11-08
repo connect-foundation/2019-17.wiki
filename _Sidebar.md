@@ -1,5 +1,5 @@
 
-[BOOSTBOOK](https://github.com/connect-foundation/2019-17/wiki/BOOST-BOOK)
+[BOOSTBOOK](https://github.com/connect-foundation/2019-17/wiki)
 
 [GROUND RULE](https://github.com/connect-foundation/2019-17/wiki/GROUND-RULE)
 
