@@ -17,6 +17,8 @@
   - [마스터클래스-기획발표(1108)](https://github.com/connect-foundation/2019-17/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4%EB%A6%AC%EB%B7%B0_%EA%B8%B0%ED%9A%8D%EB%B0%9C%ED%91%9C%ED%94%BC%EB%93%9C%EB%B0%B1(1108))
   - [마스터클래스-gitflow와회고(1111)](https://github.com/connect-foundation/2019-17/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4---gitflow%EC%99%80-%ED%9A%8C%EA%B3%A0%2811-11-2019%29)
 
+- 데일리마무리회의
+  - [1112마무리회의](https://github.com/connect-foundation/2019-17/wiki/%EB%A7%88%EB%AC%B4%EB%A6%AC%ED%9A%8C%EC%9D%98(1112))
 
 - 데일리스크럼
    - [1105스크럼](https://github.com/connect-foundation/2019-17/wiki/11-05-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
