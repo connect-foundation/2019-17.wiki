@@ -27,4 +27,5 @@
    - [1107스크럼](https://github.com/connect-foundation/2019-17/wiki/11-07-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
    - [1108스크럼](https://github.com/connect-foundation/2019-17/wiki/11-08-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
    - [1111스크럼](https://github.com/connect-foundation/2019-17/wiki/11-11-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-   - [1111스크럼](https://github.com/connect-foundation/2019-17/wiki/11-12-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+   - [1112스크럼](https://github.com/connect-foundation/2019-17/wiki/11-12-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+   - [1113스크럼](https://github.com/connect-foundation/2019-17/wiki/11-13-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
