@@ -53,7 +53,7 @@
 -> 전체 q/a시간 뒤 버그가 존재하면 수정하고 버전 맨 마지막 숫자 올리기(ex)1.0.1)
 -> master에 푸쉬
 - develop: 
-    - feature: 브랜치 컨벤션 ex)feature-01
+    - feature: 브랜치 컨벤션 ex)feature-01, feature-78/profile_page_publishing
 
 ### 풀리퀘 컨벤션
 - 풀리퀘 머지할때 반드시 squash하기
