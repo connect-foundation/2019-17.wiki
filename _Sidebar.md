@@ -9,7 +9,8 @@
 - 회고
   - [1주차회고(1108)](https://github.com/connect-foundation/2019-17/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-1%EC%A3%BC%EC%B0%A8%ED%9A%8C%EA%B3%A0(1108))
 
-
+- 학습
+  - [graph db를 선택한 이유]()
 - 스프린트
   - [2주차스프린트(1111)](https://github.com/connect-foundation/2019-17/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%5D-1%EC%A3%BC%EC%B0%A8_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8(1111))
 
