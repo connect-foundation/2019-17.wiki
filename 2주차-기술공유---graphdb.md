@@ -195,9 +195,11 @@ RETURN
 - Mysql db: 한 유저에 대해 tb_friend_relation 테이블 inner join을 통해 143명 가져옴
   -  ```mysql
      select * from tb_user as user
-     left join tb_friend_relation friend
-       on user.id = friend.user_id
-     where user.id = 'id1200';
+       left join tb_friend_relation friend
+         on user.id = friend.user_id
+       left join tb_user as user1
+         on friend.user_id2 = user1.id
+      where user.id = 'id1200';
      ```
 
 ---
