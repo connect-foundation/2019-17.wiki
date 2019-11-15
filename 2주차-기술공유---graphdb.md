@@ -1,4 +1,6 @@
-### 주제 : graphdb(neo4j)
+# 2주차 기술공유 
+
+### 주제 : graphdb 
 
 ---
 
@@ -12,6 +14,7 @@
 - node , relationship, label, properties
 ---
 ![](https://i.imgur.com/GexTAVS.png)
+
 
 - node : 그래프 DB에서 1개의 개체
 
@@ -163,7 +166,7 @@ RETURN
 
 ---
 
-## 고민
+## 고민 : 어려웠던 점
 - graph db가 관계를 나타내는데 적합한 구조를 가진다는 사실을 알게됨.
 - https://tech.kakao.com/2016/01/29/opensource-1-s2graph/ 오..?
 - https://neo4j.com/news/how-much-faster-is-a-graph-database-really/ 오2..?
@@ -254,9 +257,21 @@ RETURN
   ![](https://i.imgur.com/I20nWGZ.png)
 
 > 그럼 네이밍 규칙을 적용해서 문장을 모델링하는 것을 살펴봅시다 
+> 이런 방식으로 우리도 데이터 모델링을 함
+
 ### 겟챠 우리도 모델링을 해보자
-`User has feeds.`
-`Feed has comments.`
+(Node)-[relation]->(Node) 
+`User authored Feed`
+`Feed authored by User`
+`Feed has comments`
+`User authored Comment`
+`Comment authored by User`
+`Comment liked by User`
+`User likes comments`
+`User friend User`
+`User tagged at Feed`
+`Feed tagged User`
+![](https://i.imgur.com/LNjeKym.png)
 
 ### 프로젝트 수행 중 팀에서 어떻게 기술을 공유했는지
 - 오전 회의 때 공부한 내용 공유
@@ -264,4 +279,6 @@ RETURN
     - 공부한 내용을 발표하고 그 내용을 이해했는지 다시 말해봄.
 - 테스트 데이터, 환경을 위키로 공유
     - 기록으로 남겨야 하는부분은 위키로 공유
+### 팀에 어떤 기여를 했는지
+ - 팀원모두 기술 공유에 대한 여러 아이디어를 냄 
 
