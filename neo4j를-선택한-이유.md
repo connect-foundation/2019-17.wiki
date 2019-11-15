@@ -33,6 +33,6 @@
 
 | Case   | graphDB | Mysql |
 | ------ | ------- | ----- |
-| Depth1 | 8ms     | 2.4ms |
-| Depth2 | 26ms    | 3.9ms |
+| Depth1 | 8ms     | 0.1ms |
+| Depth2 | 26ms    | 10ms |
 
