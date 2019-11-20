@@ -17,6 +17,9 @@
 - 기술공유
   - [2주차기술공유](https://github.com/connect-foundation/2019-17/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0---graphdb)
 
+- 회의
+  - [프론트 구조](https://github.com/connect-foundation/2019-17/wiki/11-20-%ED%94%84%EB%A1%A0%ED%8A%B8-%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0-%ED%9A%8C%EC%9D%98)
+
 - 마스터클래스_정리
   - [마스터클래스-기획발표(1108)](https://github.com/connect-foundation/2019-17/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4%EB%A6%AC%EB%B7%B0_%EA%B8%B0%ED%9A%8D%EB%B0%9C%ED%91%9C%ED%94%BC%EB%93%9C%EB%B0%B1(1108))
   - [마스터클래스-gitflow와회고(1111)](https://github.com/connect-foundation/2019-17/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4---gitflow%EC%99%80-%ED%9A%8C%EA%B3%A0%2811-11-2019%29)
