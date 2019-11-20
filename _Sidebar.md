@@ -3,7 +3,7 @@
 
 [GROUND RULE](https://github.com/connect-foundation/2019-17/wiki/GROUND-RULE)
 
-[커밋 풀리케 규칙](https://github.com/connect-foundation/2019-17/wiki/commit,-pull-requst--%EC%96%91%EC%8B%9D)
+[COMMIT / PULL REQUEST RULE](https://github.com/connect-foundation/2019-17/wiki/commit,-pull-request--%EC%96%91%EC%8B%9D)
 
 
 - 회고
