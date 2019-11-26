@@ -6,6 +6,9 @@
 [COMMIT / PULL REQUEST RULE](https://github.com/connect-foundation/2019-17/wiki/commit,-pull-request--%EC%96%91%EC%8B%9D)
 
 
+---
+
+[DB](https://github.com/connect-foundation/2019-17/wiki/DB---neo4j)
 - 회고
   - [1주차회고(1108)](https://github.com/connect-foundation/2019-17/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-1%EC%A3%BC%EC%B0%A8%ED%9A%8C%EA%B3%A0(1108))
   - [2주차회고(1115)](https://github.com/connect-foundation/2019-17/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-2%EC%A3%BC%EC%B0%A8%ED%9A%8C%EA%B3%A0(1115))
