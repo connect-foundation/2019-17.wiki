@@ -61,5 +61,5 @@
    - [1202스크럼](https://github.com/connect-foundation/2019-17/wiki/12-02-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
    - [1203스크림](https://github.com/connect-foundation/2019-17/wiki/12-03-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
    - [1204스크럼](https://github.com/connect-foundation/2019-17/wiki/12-04-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-   - [1209스크럼](https://github.com/connect-foundation/2019-17/wiki/12-09-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-   - [1210스크럼](https://github.com/connect-foundation/2019-17/wiki/12-10-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+   - [1209스크럼](https://github.com/connect-foundation/2019-17/wiki/12-09-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+   - [1210스크럼](https://github.com/connect-foundation/2019-17/wiki/12-10-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
